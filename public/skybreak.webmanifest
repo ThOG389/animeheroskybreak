@@ -1,0 +1,15 @@
+{
+  "name": "Skybreak",
+  "short_name": "Skybreak",
+  "description": "A 3D arena fighter featuring Goku, Luffy, Naruto and Ichigo.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0a1b43",
+  "theme_color": "#09204c",
+  "icons": [
+    { "src": "./images/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./images/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
